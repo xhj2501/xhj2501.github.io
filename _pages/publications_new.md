@@ -3,8 +3,9 @@ permalink: /publication_new/
 title: "Publications"
 author_profile: true
 ---
-
+<!--
 ### Past Misguided Explorations
+-->
 
 <!--
 * PICELF: An Automatic Electronic Layer Layout Generation Framework for Photonic Integrated Circuits (*First PIC electrical routing tool*)  
