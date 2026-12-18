@@ -4,8 +4,11 @@ title: "Experiences"
 author_profile: true
 ---
 ## Education
-* **BE in Microelectronic Science and Technology**, University of Electronic Science and Technology of China (UESTC), 2019-2023
-* **PhD in Electronic and Computer Engineering**, The Hong Kong University of Science and Technology (HKUST), 2023-2028 (expected)
+* **BE** in **Microelectronic Science and Technology**, University of Electronic Science and Technology of China (UESTC), 2019-2023
+* **PhD** in **Electronic and Computer Engineering**, The Hong Kong University of Science and Technology (HKUST), 2023-2028 (expected)
+
+## Work
+* **Research Intern** at **Artificial Intelligence Laboratory, Huawei Hong Kong Research Center**, 2026.06.01-2026.12.31
 
 ## Award
 * **2021 China National Scholarship (top 1.2%)**
