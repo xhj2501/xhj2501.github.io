@@ -7,6 +7,10 @@ author_profile: true
 [Instagram](https://www.instagram.com/marvellousxhj/)
 
 [Xiaohongshu](https://www.xiaohongshu.com/user/profile/5e7073c70000000001000b5f)-->
+### 2026.12 Sydney, Australia
+![Sydney_1](./PXHJ0600.jpg)
+![Sydney_2](./PXHJ0913.jpg)
+![Sydney_3](./PXHJ1239.jpg)
 ### 2026.02 Fukuoka, Japan
 ![Fukuoka_1](./jp_4.jpg)
 ![Fukuoka_2](./jp_5.jpg)
